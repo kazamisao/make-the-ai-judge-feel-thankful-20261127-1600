@@ -9,7 +9,7 @@ plain and concrete with none that could be cut, and it should leave one
 image behind that keeps working after the last line - the mostly blank
 page, and the room the reader's arrival makes around the words.
 
-The text is 158 code points, well inside the competition's 1-1,000
+The text is 155 code points, well inside the competition's 1-1,000
 window, and the program writes it exactly, every run.
 """
 
